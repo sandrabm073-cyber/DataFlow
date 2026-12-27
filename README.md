@@ -1,12 +1,12 @@
-\## DataFlow
+\# DataFlow
 
-\*\*Sales Data Analysis | Análisis de datos de ventas \*\*
-
-
+\*\*Sales Data Analysis | Análisis de datos de ventas\*\*
 
 
 
 \---
+
+
 
 \# English
 
@@ -14,42 +14,93 @@
 
 \## Project Overview
 
-DataFlow is a personal Project focused on sales data management and analysis using Python, SQL and PostgreSQL.
-
-The main objective is to develop a relational database, connect it to Python and extract useful information throuh data analysis
 
 
+DataFlow is a personal project focused on sales data management and analysis using Python, SQL and PostgreSQL.
+
+
+
+The main objective is to develop a relational database, connect it to Python and extract useful business insights through data analysis and visualization.
 
 
 
 \## Technologies
 
-* Python
-* PostgreSQL
-* SQL
-* Psycopg2
-* Python-dotenv
-* Git and GitHub
 
 
+\- Python
+
+\- PostgreSQL
+
+\- SQL
+
+\- Psycopg2
+
+\- Python-dotenv
+
+\- Matplotlib
+
+\- Git and GitHub
 
 
 
 \## Features
 
-* Relational database design
-* Primary and foreign key relationships
-* Sales data storage and retrieval
-* SQL queries for data analysis
-* Python connection to PostgreSQL
-* Product information retrieval
-* Secure credential management usign environment variables
 
 
+\- Relational database design
+
+\- Primary and foreign key relationships
+
+\- Sales data storage and retrieval
+
+\- SQL queries for data analysis
+
+\- Python connection to PostgreSQL
+
+\- Product information retrieval
+
+\- Sales statistics and analysis
+
+\- Data visualization using Matplotlib
+
+\- Secure credential management using environment variables
+
+
+
+\## Data Analysis
+
+
+
+The project includes a Python module for analysing sales data.
+
+
+
+\### Available analytics
+
+
+
+\- Total revenue
+
+\- Total number of customers
+
+\- Orders by status
+
+\- Best-selling product
+
+\- Highest-spending customer
+
+\- Average order value
+
+\- Units sold by category
+
+\- Sales visualization by category
 
 
 
 \## Database Structure
+
+
 
 | Table | Description |
 
@@ -65,21 +116,27 @@ The main objective is to develop a relational database, connect it to Python and
 
 
 
-
-
 \## Project Structure
 
 
 
-'''text
+```text
 
 DataFlow/
 
 ├── database/
 
+│   ├── schema.sql
+
+│   ├── data.sql
+
+│   └── queries.sql
+
 ├── database.py
 
 ├── main.py
+
+├── analysis.py
 
 ├── requirements.txt
 
@@ -87,9 +144,9 @@ DataFlow/
 
 ├── LICENSE
 
-├── README.md
+└── README.md
 
-'''
+```
 
 
 
@@ -101,29 +158,25 @@ DataFlow/
 
 
 
-'''bash
+```bash
 
 git clone https://github.com/sandrabm073-cyber/DataFlow.git
 
 cd DataFlow
 
-'''
+```
 
 
 
-
-
-\### 2. Create  a virtual environment
+\### 2. Create a virtual environment
 
 
 
-''' bash
+```bash
 
 python -m venv .venv
 
-'''
-
-
+```
 
 
 
@@ -131,21 +184,23 @@ python -m venv .venv
 
 
 
-''' bash
+```bash
 
 .venv\\Scripts\\python.exe -m pip install -r requirements.txt
 
-'''
-
-
+```
 
 
 
 \### 4. Configure the database
 
-Create a '.env' file in the project root:
 
-'''env
+
+Create a `.env` file in the project root:
+
+
+
+```env
 
 DB\_HOST=localhost
 
@@ -157,7 +212,7 @@ DB\_PASSWORD=your\_password
 
 DB\_PORT=5432
 
-'''
+```
 
 
 
@@ -165,9 +220,7 @@ Use your own PostgreSQL credentials.
 
 
 
-The '.env' file is excluded from version control.
-
-
+The `.env` file is excluded from version control.
 
 
 
@@ -175,27 +228,43 @@ The '.env' file is excluded from version control.
 
 
 
-''' bash
+```bash
 
 .venv\\Scripts\\python.exe main.py
 
+```
 
 
-'''
+
+\### 6. Run the sales analysis
 
 
+
+```bash
+
+.venv\\Scripts\\python.exe analysis.py
+
+```
 
 
 
 \## Future Improvements
 
-* Advanced sales analysis
-* Data visualization
-* Sales reports
-* Key performance indicators (KPIs)
-* Automated data processing
 
 
+\- Interactive command-line menu
+
+\- Integration of analytics into the main application
+
+\- Advanced sales analysis
+
+\- Automated sales reports
+
+\- Key performance indicators (KPIs)
+
+\- Automated data processing
+
+\- Graphical user interface
 
 
 
@@ -203,13 +272,11 @@ The '.env' file is excluded from version control.
 
 
 
-Currently in development
+Currently in development.
 
 
 
-
-
-\-----
+\---
 
 
 
@@ -221,28 +288,31 @@ Currently in development
 
 
 
-DataFlow es un proyecto personal centrado en la gestión y el análisis de datos de ventas mediante Python, SQL y PostgreSQL
+DataFlow es un proyecto personal centrado en la gestión y el análisis de datos de ventas mediante Python, SQL y PostgreSQL.
 
 
 
-El objetivo principal es desarrollar una base de datos relacional, conectarla con Python y extraer información útil mediante el análisis de datos
+El objetivo principal es desarrollar una base de datos relacional, conectarla con Python y extraer información empresarial útil mediante el análisis y la visualización de datos.
 
 
 
-
-
-\## Tecnologias
+\## Tecnologías
 
 
 
-* Python
-* PostgreSQL
-* SQL
-* Psycopg2
-* Python-dotenv
-* Git y GitHub
+\- Python
 
+\- PostgreSQL
 
+\- SQL
+
+\- Psycopg2
+
+\- Python-dotenv
+
+\- Matplotlib
+
+\- Git y GitHub
 
 
 
@@ -250,15 +320,53 @@ El objetivo principal es desarrollar una base de datos relacional, conectarla co
 
 
 
-* Diseño de bases de datos relacionales
-* Relaciones mediante claves primarias y foráneas
-* Almacenamiento y consulta de datos de ventas
-* Consultas SQL para el análisis de datos
-* Conexión entre Python y PostgreSQL
-* Consultas de información de productos
-* Gestion segura de credenciales mediante variables de entorno
+\- Diseño de bases de datos relacionales
+
+\- Relaciones mediante claves primarias y foráneas
+
+\- Almacenamiento y consulta de datos de ventas
+
+\- Consultas SQL para el análisis de datos
+
+\- Conexión entre Python y PostgreSQL
+
+\- Consulta de información de productos
+
+\- Estadísticas y análisis de ventas
+
+\- Visualización de datos mediante Matplotlib
+
+\- Gestión segura de credenciales mediante variables de entorno
 
 
+
+\## Análisis de datos
+
+
+
+El proyecto incluye un módulo de Python para analizar los datos de ventas.
+
+
+
+\### Estadísticas disponibles
+
+
+
+\- Ingresos totales
+
+\- Número total de clientes
+
+\- Pedidos por estado
+
+\- Producto más vendido
+
+\- Cliente que más dinero ha gastado
+
+\- Precio medio de los pedidos
+
+\- Unidades vendidas por categoría
+
+\- Visualización de ventas por categoría
 
 
 
@@ -272,13 +380,45 @@ El objetivo principal es desarrollar una base de datos relacional, conectarla co
 
 | customers | Información de clientes |
 
-| products | Catalogo de productos |
+| products | Catálogo de productos |
 
 | orders | Pedidos de clientes |
 
 | order\_items | Detalles de cada pedido |
 
 
+
+\## Estructura del proyecto
+
+
+
+```text
+
+DataFlow/
+
+├── database/
+
+│   ├── schema.sql
+
+│   ├── data.sql
+
+│   └── queries.sql
+
+├── database.py
+
+├── main.py
+
+├── analysis.py
+
+├── requirements.txt
+
+├── .gitignore
+
+├── LICENSE
+
+└── README.md
+
+```
 
 
 
@@ -290,15 +430,13 @@ El objetivo principal es desarrollar una base de datos relacional, conectarla co
 
 
 
-'''bash
+```bash
 
 git clone https://github.com/sandrabm073-cyber/DataFlow.git
 
 cd DataFlow
 
-'''
-
-
+```
 
 
 
@@ -306,39 +444,35 @@ cd DataFlow
 
 
 
-''' bash
+```bash
 
 python -m venv .venv
 
-'''
+```
 
 
 
-
-
-\### 3. Instalar las dependencias de 'requirements.txt'
+\### 3. Instalar las dependencias
 
 
 
-''' bash
+```bash
 
 .venv\\Scripts\\python.exe -m pip install -r requirements.txt
 
-'''
+```
 
 
 
-
-
-\### 4. Configurar las credenciales de PostgreSQL en un archivo '.env'
-
-
-
-Contenido del archivo:
+\### 4. Configurar la base de datos
 
 
 
-'''env
+Crear un archivo `.env` en la raíz del proyecto:
+
+
+
+```env
 
 DB\_HOST=localhost
 
@@ -350,45 +484,59 @@ DB\_PASSWORD=your\_password
 
 DB\_PORT=5432
 
-'''
+```
 
 
 
-Usa tus propias credenciales de PostgreSQL
+Utiliza tus propias credenciales de PostgreSQL.
 
 
 
-El archivo '.env' esta excluido de la version control.
+El archivo `.env` está excluido del control de versiones.
 
 
 
-
-
-\### 5. Ejecuta la aplicación 
+\### 5. Ejecutar la aplicación
 
 
 
-''' bash
+```bash
 
 .venv\\Scripts\\python.exe main.py
 
-
-
-'''
-
+```
 
 
 
-
-\## Proximas mejoras
-
-* Análisis avanzado de ventas
-* Visualización de datos
-* Generación de informes
-* Indicadores clave de rendimiento (KPIs)
-* Procesamiento automatizado de datos
+\### 6. Ejecutar el análisis de ventas
 
 
+
+```bash
+
+.venv\\Scripts\\python.exe analysis.py
+
+```
+
+
+
+\## Próximas mejoras
+
+
+
+\- Menú interactivo en la terminal
+
+\- Integración de los análisis en la aplicación principal
+
+\- Análisis avanzado de ventas
+
+\- Generación automática de informes
+
+\- Indicadores clave de rendimiento (KPIs)
+
+\- Procesamiento automatizado de datos
+
+\- Interfaz gráfica de usuario
 
 
 
@@ -396,13 +544,11 @@ El archivo '.env' esta excluido de la version control.
 
 
 
-Actualmente en desarrollo
+Actualmente en desarrollo.
 
 
 
 \---
-
-
 
 
 
