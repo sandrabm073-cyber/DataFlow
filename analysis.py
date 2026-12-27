@@ -1,6 +1,6 @@
 from database import conectar
 
-conexión = conectar()
+conexion = conectar()
 cursor = conexion.cursor()
 
 
