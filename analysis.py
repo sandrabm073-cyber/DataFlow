@@ -1,4 +1,5 @@
 from database import conectar
+import matplotlib.pyplot as plt
 
 conexion = conectar()
 cursor = conexion.cursor()
