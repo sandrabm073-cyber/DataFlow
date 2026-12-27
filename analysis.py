@@ -34,7 +34,7 @@ print(f"{clientes} clientes en total")
 
 # Numero de pedidos
 cursor.execute("""
-    SELECT status, COUNT(*) AS cantidad FROM orders GROUP BY status;
+    SELECT status, COUNT(*) AS total FROM orders GROUP BY status;
 """)
 
 pedidos = cursor.fetchall()
@@ -42,7 +42,7 @@ pedidos = cursor.fetchall()
 print("Pedidos totales por estado:")
 
 for pedido in pedidos:
-    print(f"{pedido[0]}")
+    print(f"{pedido[0]}: {pedido[1]} pedidos")
 
 
 
