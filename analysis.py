@@ -41,7 +41,7 @@ pedidos = cursor.fetchall()
 print("Pedidos totales por estado:")
 
 for pedido in pedidos:
-    print(f"{pedido[0]}
+    print(f"{pedido[0]})
 
 
 
