@@ -120,8 +120,7 @@ for venta in ventas:
 
 # Graficos de ventas
 cursor.execute("""
-    SELECT products.category, SUM(order_items.quantity)
-    FROM products
+    SELECT products.category, SUM(order_items.quantity) FROM products
     INNER JOIN order_items ON products.id = order_items.product_id
     INNER JOIN orders ON order_items.order_id = orders.id
     WHERE orders.status = 'Completed'
