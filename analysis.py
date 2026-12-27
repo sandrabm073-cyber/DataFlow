@@ -56,6 +56,7 @@ cursor.execute("""
     GROUP BY products.id, products.name
     ORDER BY unidades DESC
     LIMIT 1;
+""")
 
 producto_top = cursor.fetchone()
 
