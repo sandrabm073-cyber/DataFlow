@@ -18,5 +18,3 @@ INSERT INTO orders (customer_id, status) VALUES
 	(3, 'Cancelled'),
 	(4, 'Pending'),
 	(5, 'Completed');
-
-S
